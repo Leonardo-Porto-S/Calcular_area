@@ -1,0 +1,150 @@
+def escolher_tipo_calculo():
+    print('\nＣＡＬＣＵＬＡＤＯＲＡ　ＤＯ　ＢＥＴＯ')
+
+    print('\nEscolha uma das opções abaixo')
+
+    print('\n1 - Calculadora tridimensional ')
+    print('2 - Calculadora plana\n')
+
+    escolha_tipo = int(input('Digite a calculadora desejada: '))
+
+    if escolha_tipo == 1:
+        calculadora_tridimensional()
+    else:
+        calculadora_plana()
+    
+
+def calculadora_tridimensional():
+    print('\n1 - Calcular a area de uma piramide')
+    print('2 - Calcular a area de um paralalepipedo')
+    print('3 - Calcular a area de um cubo')
+    print('4 - Calcular a area de um esfera')
+   
+    escolha_do_usuario = int(input('\nDigite a opção desejada: '))
+ 
+    if escolha_do_usuario == 1:
+        calcular_area_piramide
+    elif escolha_do_usuario == 2:
+        calcular_area_paralelepipedo()
+    elif escolha_do_usuario == 3:
+        calcular_area_cubo()
+    elif escolha_do_usuario == 4:
+        calcular_area_esfera()
+    else:
+        finalizar_programa()   
+
+def calcular_area_piramide():
+
+    # NAO CONSEGUI 
+
+    lado = int(input('Digite o tamanho do lado: '))
+    base = int(input('Digite o tamnho da base: '))
+
+    rst_lado = base * base
+    rst_base = 4 * lado 
+
+    area = rst_lado + rst_base 
+    escolher_outro_calculo
+
+def calcular_area_paralelepipedo():
+
+    comprimento = int(input('Digtite o comprimento: '))
+    largura = int(input('Digtite a largura: '))
+    altura = int(input('Digtite a altura: '))
+
+    ab = comprimento * largura
+    ac = comprimento * altura 
+    bc =  largura * altura
+
+    area_total = 2 * (ab + ac + bc) 
+
+    print(f'com o comprimento de {comprimento}, a largura de {largura} e a altura de {altura} sua area é de {area_total}')
+    escolher_outro_calculo
+
+def calcular_area_cubo():
+    aresta = int(input('Digite o tamanho da aresta: '))
+
+    area_face = aresta * aresta 
+    area_total = 6 * area_face
+
+    print(f'Com a aresta de {area_face} a area do seu cubo é de: {area_total}')
+    escolher_outro_calculo
+
+def calcular_area_esfera():
+    pi = 3,14
+    raio = int(input('Digite o tamanho do seu raio: '))
+
+    area_total = 4 * pi * (raio * raio)
+
+    print(f'Com seu raio {raio} a area da sua esfera é de: {area_total}')
+    escolher_outro_calculo
+
+def calculadora_plana():
+    
+    print('\n1 - Calcular a area de um triangulo')
+    print('2 - Calcular a area de um retangulo')
+    print('3 - Calcular a area de um quadrado')
+    print('4  Calcular a area de um circulo')
+   
+    escolha_do_usuario = int(input('\nDigite a opção desejada: '))
+ 
+    if escolha_do_usuario == 1:
+        calcular_area_triangulo()
+    elif escolha_do_usuario == 2:
+        calcular_area_retangulo()
+    elif escolha_do_usuario == 3:
+        calcular_area_quadrado()
+    elif escolha_do_usuario == 4:
+        calcular_area_circulo()
+    else:
+        finalizar_programa()   
+ 
+def calcular_area_triangulo():
+    base = int(input('\nDigite o tamanho da base: '))
+    altura = int(input('Digite o tamanho da altura: '))
+ 
+    area = (base * altura) / 2
+ 
+    print(f'\nCom sua base {base} e sua altura {altura} a area do seu triangulo é: {area}')
+    escolher_outro_calculo
+ 
+def calcular_area_retangulo():
+    base = int(input('\nDigite o tamanho da base: '))
+    altura = int(input('Digite o tamanho da altura: '))
+ 
+    area = base * altura
+ 
+    print(f'\nCom sua base {base} e sua altura {altura} a area do seu retangulo é: {area}')
+    escolher_outro_calculo
+ 
+def calcular_area_quadrado():
+    lado = int(input('\nDigite o tamanho do lado do quadrado: '))
+ 
+    area = lado * lado
+    
+    print(f'\nCom seu lado {lado} a area do seu quadrado é: {area}')
+    escolher_outro_calculo
+
+def calcular_area_circulo():
+    pi = 3.14
+    raio = int(input('Digite o tamnho do raio do circulo: '))
+
+    area = pi * (raio * raio)
+
+    print(f'\nCom seu raio {raio} a area do seu circulo é: {area}')
+    escolher_outro_calculo
+
+def escolher_outro_calculo():
+    escolha = input('\nAperte ENTER para escolher outro ou o mesmo calculo')
+    main()
+
+def finalizar_programa():
+    print('Finalizando programa!')
+
+def main():
+    escolher_tipo_calculo()
+    escolher_outro_calculo()
+ 
+ 
+if __name__ == "__main__":
+    main()
